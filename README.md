@@ -31,7 +31,7 @@ escapula-care-app/
 ## Multimedia
 Cada tarjeta puede mostrar hasta cuatro pestañas: **Ilustración** (imagen estática), **Animación** (GIF, solo si el ejercicio tiene uno), **Vídeo local** (HTML5, opcional) y **Vídeo guía** (YouTube). La app funciona sin archivos multimedia: si falta algo, se muestra un marcador de posición o se oculta la pestaña sin romper la interfaz.
 
-### Ilustraciones ya enlazadas (15)
+### Ilustraciones ya enlazadas (18)
 Estas imágenes de `assets/img/` están asociadas a su ejercicio correspondiente:
 
 - Face pull en polea → Face Pull en polea alta
@@ -49,6 +49,9 @@ Estas imágenes de `assets/img/` están asociadas a su ejercicio correspondiente
 - Estiramiento hacia la axila → Flexión y rotación hacia la axila
 - Estiramiento abrazo manos entrelazadas → Abrazo / manos entrelazadas
 - Estiramiento de pectoral en marco de puerta → Estiramiento de pectoral (Movilidad)
+- Apertura lateral «libro abierto» → Apertura lateral (open book)
+- Enhebrar la aguja → Enhebrar la aguja en cuadrupedia
+- Descarga en foam roller longitudinal → Descarga en foam roller (extra)
 
 ### GIFs animados ya enlazados (4)
 Estos archivos de `assets/gif/` se muestran en la pestaña «Animación»:
@@ -58,15 +61,8 @@ Estos archivos de `assets/gif/` se muestran en la pestaña «Animación»:
 - Rotación externa de hombro con banda
 - Rotación torácica en cuadrupedia
 
-### Ilustraciones pendientes (3)
-Los siguientes ejercicios aún no tienen imagen asociada (se mostrará el marcador de posición):
-
-**Movilidad**
-- Apertura lateral «libro abierto»
-
-**Estiramientos**
-- Enhebrar la aguja
-- Descarga en foam roller (extra)
+### Ilustraciones pendientes (0)
+Todas las ilustraciones están enlazadas.
 
 ### Añadir más GIFs
 Coloca el archivo en `assets/gif/` y asigna su ruta al campo `gifLocal` del ejercicio en `js/data.js` (p. ej. `gifLocal: "assets/gif/mi-ejercicio.gif"`). Si es `null`, la pestaña «Animación» no aparece.

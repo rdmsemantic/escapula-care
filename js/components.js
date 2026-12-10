@@ -254,13 +254,13 @@ function renderExerciseCard(e) {
     '<h3 class="card__title">' + esc(e.titulo) + "</h3>" +
     '<div class="card__actions">' +
     '<span class="tag ' + tag.cls + '">' + tag.label + "</span>" +
-    '<button type="button" class="card__toggle" aria-expanded="true" aria-controls="' + bodyId + '" ' +
-    'data-titulo="' + esc(e.titulo) + '" aria-label="Contraer ' + esc(e.titulo) + '">' +
+    '<button type="button" class="card__toggle" aria-expanded="false" aria-controls="' + bodyId + '" ' +
+    'data-titulo="' + esc(e.titulo) + '" aria-label="Expandir ' + esc(e.titulo) + '">' +
     '<span class="card__chevron" aria-hidden="true">▾</span>' +
     "</button>" +
     "</div>" +
     "</header>" +
-    '<div class="card__body" id="' + bodyId + '">' +
+    '<div class="card__body" id="' + bodyId + '" hidden>' +
     renderMedia(e) +
     renderPills(e) +
     renderMuscles(e) +
