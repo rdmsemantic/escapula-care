@@ -330,7 +330,7 @@ const EJERCICIOS = [
     musculosPrincipales: ["Columna torácica", "Pectoral"],
     musculosSecundarios: ["Oblicuos / intercostales"],
     dosificacion: { series: "5–6 reps", repeticiones: "pausa 2–3 s / lado", descanso: null, tempo: "Lento y controlado", tiempoEstimadoMin: 1.5, rpe: null },
-    media: { imagenLocal: "assets/img/mov-open-book.jpg", gifLocal: null, videoMp4: "assets/videos/mov-open-book.mp4", youtubeId: "2et2ZXUk6co" },
+    media: { imagenLocal: "assets/img/mov-open-book.jpg", gifLocal: null, videoMp4: "assets/videos/mov-open-book.mp4", youtubeId: "7bHo21_1aks" },
     pasos: [
       "Túmbate de lado con caderas y rodillas flexionadas y los brazos extendidos al frente.",
       "Abre el brazo superior hacia el lado contrario como si pasaras una página de un libro.",
